@@ -1,0 +1,7 @@
+/Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeApplication.java
+/Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+/Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/Topics.java
+/Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+/Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/model/CatalogItem.java
+/Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/model/PlaybackEvent.java
+/Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/validation/PlaybackEventValidator.java

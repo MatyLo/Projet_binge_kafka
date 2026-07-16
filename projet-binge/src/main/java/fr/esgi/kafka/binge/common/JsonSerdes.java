@@ -6,6 +6,7 @@ import org.apache.kafka.common.serialization.Deserializer;
 import org.apache.kafka.common.serialization.Serde;
 import org.apache.kafka.common.serialization.Serdes;
 import org.apache.kafka.common.serialization.Serializer;
+import com.fasterxml.jackson.databind.JsonNode;
 
 /** Serdes JSON generiques (fournis). */
 public final class JsonSerdes {
@@ -65,6 +66,22 @@ public final class JsonSerdes {
             return MAPPER.writeValueAsString(value);
         } catch (Exception e) {
             throw new RuntimeException("Serialisation JSON impossible", e);
+        }
+    }
+
+    /**
+     * Parse en arbre JSON générique, sans jamais lever d'exception.
+     * Renvoie null uniquement si le JSON est syntaxiquement cassé
+     * (tronqué, vide, non-JSON) — c'est le rempart contre le poison pill.
+     */
+    public static JsonNode parseTree(String json) {
+        if (json == null || json.isBlank()) {
+            return null;
+        }
+        try {
+            return MAPPER.readTree(json);
+        } catch (Exception e) {
+            return null;
         }
     }
 }

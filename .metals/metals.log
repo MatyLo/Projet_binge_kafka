@@ -1,0 +1,470 @@
+2026.07.16 12:48:05 INFO  Started: Metals version 1.6.7 in folders '/Users/matylo/Documents/Projet-kafka' for client Visual Studio Code 1.124.2.
+2026.07.16 12:48:05 INFO  Memory monitor started
+2026.07.16 12:48:05 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.07.16 12:48:05 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:48:05 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:48:05 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:48:05 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:48:07 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:48:07 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:48:07 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:48:10 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:48:16 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:48:16 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:48:16 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:49:02 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:49:02 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:49:02 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:49:02 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:49:02 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:49:14 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:49:18 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:49:18 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:49:18 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:49:19 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:49:19 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:49:20 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:52:23 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:52:23 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+juil. 16, 2026 12:52:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 73
+2026.07.16 12:52:23 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:52:23 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:52:23 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:10 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:13 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:13 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:13 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:19 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:19 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:23 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:24 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+2026.07.16 12:53:24 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:24 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:24 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:24 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:25 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+2026.07.16 12:53:25 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:25 WARN  Running javac-semanticdb failed for file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Output:
+
+2026.07.16 12:53:25 INFO  Created report: Optional[file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java]
+2026.07.16 12:53:25 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_12-53-25-682.md")
+2026.07.16 12:53:25 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:25 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:29 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:29 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:31 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:31 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:33 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:33 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:34 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+2026.07.16 12:53:33 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_12-53-25-682.md")
+2026.07.16 12:53:34 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:34 WARN  Running javac-semanticdb failed for file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Output:
+
+2026.07.16 12:53:35 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:35 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:35 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:35 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:36 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:37 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_12-53-25-682.md")
+2026.07.16 12:53:37 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+2026.07.16 12:53:37 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:37 WARN  Running javac-semanticdb failed for file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Output:
+
+2026.07.16 12:53:37 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:37 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:38 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_12-53-25-682.md")
+2026.07.16 12:53:38 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+2026.07.16 12:53:38 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:38 WARN  Running javac-semanticdb failed for file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Output:
+
+2026.07.16 12:53:39 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:39 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:39 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:40 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:41 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:41 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:41 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:42 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:42 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:42 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:42 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:42 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+2026.07.16 12:53:43 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_12-53-25-682.md")
+2026.07.16 12:53:43 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:53:43 WARN  Running javac-semanticdb failed for file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Output:
+
+2026.07.16 12:53:47 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:56:15 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:15 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java
+2026.07.16 12:56:15 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 12:56:15 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:15 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:39 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:39 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:39 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:39 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:41 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:41 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:41 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:41 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:41 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:42 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java
+2026.07.16 12:56:42 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:42 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:43 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:45 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:56:45 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 12:59:34 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:59:34 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 12:59:34 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:59:34 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:59:34 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:59:34 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:59:35 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:59:35 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 12:59:35 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:08 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:24 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:24 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:25 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:27 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:27 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:27 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:28 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:28 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:28 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:29 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:00:29 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:28 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:29 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:29 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:29 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:29 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:47 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:47 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:51 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:51 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:51 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:51 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:52 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:00:52 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:52 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:52 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:53 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:52 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:52 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:52 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:53 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:52 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:54 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:54 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:54 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:54 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:54 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:54 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:54 INFO  Created report: Optional[file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java]
+2026.07.16 13:00:54 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_13-00-55-536.md")
+2026.07.16 13:00:54 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:00:55 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:55 WARN  Running javac-semanticdb failed for file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Output:
+
+2026.07.16 13:00:55 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:55 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:55 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:55 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:55 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:55 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:56 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:55 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:57 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:57 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_13-00-55-536.md")
+2026.07.16 13:00:57 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:00:57 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:57 WARN  Running javac-semanticdb failed for file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Output:
+
+2026.07.16 13:00:57 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:57 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:57 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:58 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:57 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:58 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:59 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_13-00-55-536.md")
+2026.07.16 13:00:59 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:00:59 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:59 WARN  Running javac-semanticdb failed for file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Output:
+
+2026.07.16 13:00:59 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:59 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:00:59 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:00 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:00 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:00 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:00 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:00 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:00 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:01 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:02 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:02 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_13-00-55-536.md")
+2026.07.16 13:01:02 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:01:02 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:02 WARN  Running javac-semanticdb failed for file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Output:
+
+2026.07.16 13:01:02 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:03 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:44 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:44 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:45 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:45 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:01:45 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:02:13 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:02:13 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:02:14 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:02:16 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:02:16 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_13-00-55-536.md")
+2026.07.16 13:02:16 WARN  Running javac-semanticdb failed for file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Output:
+
+2026.07.16 13:02:29 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:02:29 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:02:29 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:02:29 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:02:33 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:02:33 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_13-00-55-536.md")
+2026.07.16 13:02:57 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:02:57 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:02:57 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:02:58 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:02:58 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_13-00-55-536.md")
+2026.07.16 13:02:58 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:02:58 WARN  Running javac-semanticdb failed for file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Output:
+
+2026.07.16 13:02:58 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:02:58 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:03:08 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:03:08 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:03:10 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:03:10 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:03:11 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_13-00-55-536.md")
+2026.07.16 13:03:11 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:03:11 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:03:11 WARN  Running javac-semanticdb failed for file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Output:
+
+2026.07.16 13:03:41 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:03:53 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:03:53 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:04 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:04 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:32 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:32 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:33 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:35 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:37 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:37 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:39 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:37:39 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_13-00-55-536.md")
+2026.07.16 13:37:39 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:39 WARN  Running javac-semanticdb failed for file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Output:
+
+2026.07.16 13:37:39 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:39 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:39 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:40 INFO  QDox parse error in file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java (full report at: "/Users/matylo/Documents/Projet-kafka/.metals/.reports/metals-full/2026-07-16/r_qdox-error_13-00-55-536.md")
+2026.07.16 13:37:40 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:37:40 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:40 WARN  Running javac-semanticdb failed for file:///Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Output:
+
+2026.07.16 13:37:41 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:42 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:43 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:43 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:43 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:47 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:37:49 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+juil. 16, 2026 1:37:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 527
+2026.07.16 13:37:49 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:39:09 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:39:09 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:42:13 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:42:55 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:47:34 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:47:36 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:47:36 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+juil. 16, 2026 1:47:36 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 561
+2026.07.16 13:47:36 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:47:38 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:47:38 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:47:39 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:48:11 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:48:11 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:48:11 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:48:13 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:13 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java
+2026.07.16 13:48:13 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:13 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:13 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:13 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:17 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:17 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:33 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:45 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:48:45 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+2026.07.16 13:48:45 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:48:45 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:48:45 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:48:45 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:48:45 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:48:45 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:48:47 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:48:52 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:52 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java
+2026.07.16 13:48:52 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:52 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:52 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:52 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:52 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:53 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:48:53 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:49:22 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:49:22 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:49:24 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:49:24 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:49:24 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:49:24 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:49:44 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:49:44 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:50:14 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:50:14 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:50:14 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:50:17 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:50:17 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:52:24 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:52:24 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:25 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+2026.07.16 13:52:25 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:25 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:25 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:25 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:29 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:31 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:33 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:33 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:34 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:34 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:34 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:37 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:37 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:37 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:38 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:38 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:38 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+2026.07.16 13:52:39 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:40 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:40 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:41 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:42 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:41 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:42 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:41 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:42 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:42 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:42 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:43 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+2026.07.16 13:52:43 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:42 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:43 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:43 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:45 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:45 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:46 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:47 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:47 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:47 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:47 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:47 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+2026.07.16 13:52:48 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:48 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:48 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:52:49 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 13:53:18 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:53:18 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:53:18 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:53:18 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:53:18 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:53:18 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:53:18 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:53:19 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:53:46 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:53:46 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:53:46 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:53:48 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:53:48 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:54:09 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:54:09 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:54:10 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:54:10 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:54:10 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:54:11 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:54:12 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:54:12 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 13:54:12 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:54:12 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:54:12 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:54:13 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:54:31 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:55:24 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:56:17 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:56:17 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 13:56:17 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+juil. 16, 2026 1:56:18 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 760
+2026.07.16 13:57:07 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/validation/PlaybackEventValidator.java. Using fallback presentation compiler.
+2026.07.16 13:57:07 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 14:12:31 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+juil. 16, 2026 2:33:13 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+juil. 16, 2026 2:33:17 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+2026.07.16 14:34:37 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 14:34:37 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java
+2026.07.16 14:34:37 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 14:34:37 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 14:34:37 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 14:34:37 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 14:34:37 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 14:34:38 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 14:34:38 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 14:34:41 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeTopology.java. Using fallback presentation compiler.
+2026.07.16 14:34:44 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeApplication.java. Using fallback presentation compiler.
+2026.07.16 14:34:44 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeApplication.java. Using fallback presentation compiler.
+2026.07.16 14:34:44 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeApplication.java. Using fallback presentation compiler.
+2026.07.16 14:34:44 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeApplication.java. Using fallback presentation compiler.
+2026.07.16 14:34:44 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/BingeApplication.java. Using fallback presentation compiler.
+2026.07.16 14:59:46 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 14:59:46 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+2026.07.16 14:59:46 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 14:59:46 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 14:59:46 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 14:59:47 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 14:59:51 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 14:59:53 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 14:59:53 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 14:59:53 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 14:59:55 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 14:59:57 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 14:59:57 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 14:59:57 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 14:59:58 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 14:59:58 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 15:00:36 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 15:00:36 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 15:00:44 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 15:02:34 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 15:10:44 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 15:11:09 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 15:11:09 WARN  no build target for: /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java
+2026.07.16 15:11:09 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 15:11:09 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
+2026.07.16 15:11:09 INFO  no build target found for /Users/matylo/Documents/Projet-kafka/projet-binge/src/main/java/fr/esgi/kafka/binge/common/JsonSerdes.java. Using fallback presentation compiler.
