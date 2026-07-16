@@ -19,6 +19,15 @@ import org.apache.kafka.streams.kstream.Materialized;
 import org.apache.kafka.streams.kstream.Named;
 import org.apache.kafka.streams.kstream.Produced;
 import org.apache.kafka.streams.state.Stores;
+
+import fr.esgi.kafka.binge.model.CatalogItem;
+import fr.esgi.kafka.binge.model.TrendingEntry;
+import org.apache.kafka.streams.kstream.GlobalKTable;
+import org.apache.kafka.streams.kstream.TimeWindows;
+import org.apache.kafka.streams.kstream.Windowed;
+
+import java.time.Duration;
+import java.time.Instant;
  
 import java.util.Map;
 
@@ -117,8 +126,42 @@ public final class BingeTopology {
                         contentId,
                         JsonSerdes.toJson(new ViewCount(contentId, count))))
                 .to(Topics.VIEWS_BY_TITLE, Produced.with(Serdes.String(), Serdes.String()));
+        
+        
         // BINGE-3 - Top tendances par genre (fenetres + jointure catalogue)
         //                                               -> Topics.TRENDING
+
+        // Fenêtres hopping 10 min / avance 1 min, grace period 3h (retard max
+        // documenté = 180 min). Même flux dédupliqué + filtré PLAY que BINGE-2.
+        KTable<Windowed<String>, Long> windowedViews = deduplicated
+                .filter((userId, event) -> "PLAY".equals(event.eventType()))
+                .groupBy(
+                        (userId, event) -> event.contentId(),
+                        Grouped.with(Serdes.String(), JsonSerdes.of(PlaybackEvent.class)))
+                .windowedBy(TimeWindows
+                        .ofSizeAndGrace(Duration.ofMinutes(10), Duration.ofHours(3))
+                        .advanceBy(Duration.ofMinutes(1)))
+                .count(Materialized.as("trending-window-store"));
+
+        // Référentiel répliqué sur chaque instance : pas de co-partitionnement
+        // requis, jointure locale, n'importe quelle clé côté flux.
+        GlobalKTable<String, CatalogItem> catalog = builder.globalTable(
+                Topics.CATALOG,
+                Consumed.with(Serdes.String(), JsonSerdes.of(CatalogItem.class)));
+
+        windowedViews.toStream()
+                .leftJoin(
+                        catalog,
+                        (windowedKey, count) -> windowedKey.key(),           // sélecteur de clé pour le GlobalKTable
+                        (windowedKey, count, catalogItem) -> JsonSerdes.toJson(new TrendingEntry(
+                                windowedKey.key(),
+                                catalogItem != null ? catalogItem.title() : "UNKNOWN",
+                                catalogItem != null ? catalogItem.genre() : "UNKNOWN",
+                                Instant.ofEpochMilli(windowedKey.window().start()).toString(),
+                                Instant.ofEpochMilli(windowedKey.window().end()).toString(),
+                                count)))
+                .map((windowedKey, json) -> KeyValue.pair(windowedKey.key(), json))
+                .to(Topics.TRENDING, Produced.with(Serdes.String(), Serdes.String()));
         // BINGE-4 - Alerte qualite "buffering storm"    -> Topics.ALERTS_QOE
         // BINGE-5 - Sessions utilisateur (session windows) -> Topics.SESSIONS
         // BINGE-6 (bonus) - API REST Interactive Queries (cf. README)
