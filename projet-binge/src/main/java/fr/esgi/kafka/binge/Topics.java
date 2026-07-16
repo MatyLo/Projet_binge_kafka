@@ -20,7 +20,7 @@ public final class Topics {
 
     /** Code groupe, obligatoire sur le cluster partage. */
     public static final String GROUPE =
-            System.getenv().getOrDefault("GROUPE", "grp00");
+            System.getenv().getOrDefault("GROUPE", "grp14");
 
     public static String out(String suffix) {
         return GROUPE + "." + suffix;

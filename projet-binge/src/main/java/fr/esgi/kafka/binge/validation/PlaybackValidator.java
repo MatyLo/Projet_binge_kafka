@@ -1,5 +1,6 @@
 package fr.esgi.kafka.binge.validation;
 
+import com.fasterxml.jackson.databind.JsonNode;
 import fr.esgi.kafka.binge.model.PlaybackEvent;
 
 import java.time.Instant;
@@ -8,10 +9,13 @@ import java.util.Set;
 
 /**
  * Validateur métier pour les événements de lecture vidéo.
- * Vérifie la présence et la cohérence de chaque champ selon les spécifications
- * du README (section Topics et formats / Anomalies).
  *
- * Retourne null si l'événement est valide, ou un message d'erreur descriptif sinon.
+ * Travaille sur un {@link JsonNode} (arbre JSON brut) plutôt que sur un
+ * objet déjà désérialisé. Avantage : on peut diagnostiquer précisément
+ * le champ fautif même quand le type est incorrect (ex. "position_seconds": "douze").
+ *
+ * Retourne un {@link Outcome} encapsulant soit l'événement valide,
+ * soit la raison du rejet — jamais les deux à la fois.
  */
 public final class PlaybackValidator {
 
@@ -28,61 +32,109 @@ public final class PlaybackValidator {
             Set.of("EU-FR", "EU-DE", "EU-ES", "US-EAST", "US-WEST", "APAC");
 
     /**
-     * Valide un PlaybackEvent déjà parsé (non null).
-     *
-     * @return null si valide, sinon le message d'erreur
+     * Résultat de la validation. Exactement un des deux champs est non-null.
+     *   - event non-null → message valide, prêt pour le pipeline.
+     *   - reason non-null → message invalide, à router vers la DLQ.
      */
-    public static String validate(PlaybackEvent event) {
-        // --- Champs requis non null et non vides ---
-        if (isBlank(event.eventId())) {
-            return "Champ requis absent ou vide : event_id";
-        }
-        if (isBlank(event.eventType())) {
-            return "Champ requis absent ou vide : event_type";
-        }
-        if (isBlank(event.userId())) {
-            return "Champ requis absent ou vide : user_id";
-        }
-        if (isBlank(event.contentId())) {
-            return "Champ requis absent ou vide : content_id";
-        }
-        if (isBlank(event.device())) {
-            return "Champ requis absent ou vide : device";
-        }
-        if (isBlank(event.region())) {
-            return "Champ requis absent ou vide : region";
-        }
-        if (isBlank(event.timestamp())) {
-            return "Champ requis absent ou vide : timestamp";
-        }
-
-        // --- Enums ---
-        if (!VALID_EVENT_TYPES.contains(event.eventType())) {
-            return "Enum inconnue pour event_type : " + event.eventType();
-        }
-        if (!VALID_DEVICES.contains(event.device())) {
-            return "Enum inconnue pour device : " + event.device();
-        }
-        if (!VALID_REGIONS.contains(event.region())) {
-            return "Enum inconnue pour region : " + event.region();
-        }
-
-        // --- Bornes numériques ---
-        if (event.positionSeconds() != null && event.positionSeconds() < 0) {
-            return "Valeur hors bornes : position_seconds = " + event.positionSeconds();
-        }
-
-        // --- Timestamp ISO-8601 parsable ---
-        try {
-            Instant.parse(event.timestamp());
-        } catch (DateTimeParseException e) {
-            return "Timestamp illisible (non ISO-8601) : " + event.timestamp();
-        }
-
-        return null; // valide
+    public record Outcome(PlaybackEvent event, String reason) {
+        public boolean isValid() { return reason == null; }
+        public static Outcome ok(PlaybackEvent e) { return new Outcome(e, null); }
+        public static Outcome rejected(String r) { return new Outcome(null, r); }
     }
 
-    private static boolean isBlank(String s) {
-        return s == null || s.isBlank();
+    /**
+     * Valide un arbre JSON brut.
+     * @param node résultat de {@code JsonSerdes.parseTree(rawJson)}, peut être null.
+     * @return Outcome valide ou raison de rejet.
+     */
+    public static Outcome validate(JsonNode node) {
+        if (node == null) {
+            return Outcome.rejected("JSON illisible ou tronqué");
+        }
+
+        // --- Champs textuels requis (présent, non-null, de type string, non vide) ---
+        String err;
+        if ((err = checkRequiredText(node, "event_id")) != null) return Outcome.rejected(err);
+        if ((err = checkRequiredText(node, "event_type")) != null) return Outcome.rejected(err);
+        if ((err = checkRequiredText(node, "user_id")) != null) return Outcome.rejected(err);
+        if ((err = checkRequiredText(node, "content_id")) != null) return Outcome.rejected(err);
+        if ((err = checkRequiredText(node, "device")) != null) return Outcome.rejected(err);
+        if ((err = checkRequiredText(node, "region")) != null) return Outcome.rejected(err);
+
+        // --- Enums (le champ existe déjà, on vérifie la valeur) ---
+        String eventType = node.get("event_type").asText();
+        if (!VALID_EVENT_TYPES.contains(eventType))
+            return Outcome.rejected("Enum inconnue pour event_type : " + eventType);
+
+        String device = node.get("device").asText();
+        if (!VALID_DEVICES.contains(device))
+            return Outcome.rejected("Enum inconnue pour device : " + device);
+
+        String region = node.get("region").asText();
+        if (!VALID_REGIONS.contains(region))
+            return Outcome.rejected("Enum inconnue pour region : " + region);
+
+        // --- position_seconds : entier ≥ 0 ---
+        if ((err = checkPositionSeconds(node)) != null) return Outcome.rejected(err);
+
+        // --- timestamp : chaîne parsable en ISO-8601 ---
+        if ((err = checkTimestamp(node)) != null) return Outcome.rejected(err);
+
+        // --- bitrate_kbps (optionnel mais doit être un entier si présent) ---
+        Integer bitrateKbps = null;
+        JsonNode brNode = node.get("bitrate_kbps");
+        if (brNode != null && !brNode.isNull()) {
+            if (!brNode.isIntegralNumber())
+                return Outcome.rejected("Mauvais type : bitrate_kbps");
+            bitrateKbps = brNode.asInt();
+        }
+
+        // --- Construction de l'objet validé ---
+        PlaybackEvent event = new PlaybackEvent(
+                node.get("event_id").asText(),
+                eventType,
+                node.get("user_id").asText(),
+                node.get("content_id").asText(),
+                device,
+                region,
+                node.get("position_seconds").asInt(),
+                bitrateKbps,
+                node.get("timestamp").asText());
+
+        return Outcome.ok(event);
+    }
+
+    /** Vérifie qu'un champ est présent, non-null, de type texte et non vide. */
+    private static String checkRequiredText(JsonNode node, String field) {
+        if (!node.has(field)) return "Champ requis absent : " + field;
+        JsonNode value = node.get(field);
+        if (value.isNull()) return "Champ requis null : " + field;
+        if (!value.isTextual()) return "Mauvais type pour " + field;
+        if (value.asText().isBlank()) return "Champ requis vide : " + field;
+        return null;
+    }
+
+    /** Vérifie position_seconds : présent, entier, ≥ 0. */
+    private static String checkPositionSeconds(JsonNode node) {
+        if (!node.has("position_seconds")) return "Champ requis absent : position_seconds";
+        JsonNode value = node.get("position_seconds");
+        if (value.isNull()) return "Champ requis null : position_seconds";
+        if (!value.isIntegralNumber()) return "Mauvais type : position_seconds";
+        if (value.asInt() < 0) return "Valeur hors bornes : position_seconds = " + value.asInt();
+        return null;
+    }
+
+    /** Vérifie timestamp : présent, texte, parsable ISO-8601. */
+    private static String checkTimestamp(JsonNode node) {
+        if (!node.has("timestamp")) return "Champ requis absent : timestamp";
+        JsonNode value = node.get("timestamp");
+        if (value.isNull()) return "Champ requis null : timestamp";
+        if (!value.isTextual()) return "Mauvais type : timestamp";
+        try {
+            Instant.parse(value.asText());
+        } catch (DateTimeParseException e) {
+            return "Timestamp illisible (non ISO-8601) : " + value.asText();
+        }
+        return null;
     }
 }

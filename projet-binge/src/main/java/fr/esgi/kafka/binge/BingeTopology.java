@@ -3,6 +3,7 @@ package fr.esgi.kafka.binge;
 import fr.esgi.kafka.binge.common.JsonSerdes;
 import fr.esgi.kafka.binge.model.*;
 import fr.esgi.kafka.binge.validation.PlaybackValidator;
+import fr.esgi.kafka.binge.validation.PlaybackValidator.Outcome;
 import org.apache.kafka.common.serialization.Serdes;
 import org.apache.kafka.common.utils.Bytes;
 import org.apache.kafka.streams.KeyValue;
@@ -23,6 +24,9 @@ public final class BingeTopology {
 
     private BingeTopology() {}
 
+    /** Message brut + verdict de validation, pour garder le JSON original jusqu'à la DLQ. */
+    private record Validated(String rawJson, Outcome outcome) {}
+
     public static void build(StreamsBuilder builder) {
 
         // ==== BINGE-1 — Ingestion fiable (8 pts) ====
@@ -32,33 +36,27 @@ public final class BingeTopology {
                 Topics.PLAYBACK_EVENTS,
                 Consumed.with(Serdes.String(), Serdes.String()));
 
-        // Parse + validation en une seule passe.
-        // parseOrNull évite le poison pill : retourne null au lieu de crasher.
-        KStream<String, ParseResult> parsed = raw.mapValues(rawJson -> {
-            PlaybackEvent event = JsonSerdes.parseOrNull(rawJson, PlaybackEvent.class);
-            if (event == null) {
-                return new ParseResult(null, "JSON illisible ou tronqué", rawJson);
-            }
-            String error = PlaybackValidator.validate(event);
-            if (error != null) {
-                return new ParseResult(null, error, rawJson);
-            }
-            return new ParseResult(event, null, rawJson);
+        // parseTree() + validate() en une passe.
+        // parseTree renvoie null au lieu de crasher (rempart contre le poison pill).
+        // validate travaille sur le JsonNode brut pour diagnostiquer chaque champ.
+        KStream<String, Validated> validated = raw.mapValues(json -> {
+            var node = JsonSerdes.parseTree(json);
+            return new Validated(json, PlaybackValidator.validate(node));
         });
 
         // split() sépare valides / invalides (API Kafka 4.x, remplace branch())
-        var branches = parsed.split(Named.as("route-"))
-                .branch((key, pr) -> pr.event() == null, Branched.as("dlq"))
+        var branches = validated.split(Named.as("route-"))
+                .branch((key, v) -> !v.outcome().isValid(), Branched.as("dlq"))
                 .defaultBranch(Branched.as("ok"));
 
         // Invalides → DLQ avec raison + message original brut
         branches.get("route-dlq")
-                .mapValues(pr -> JsonSerdes.toJson(new DlqMessage(pr.error(), pr.raw())))
+                .mapValues(v -> JsonSerdes.toJson(Map.of("reason", v.outcome().reason(), "raw", v.rawJson())))
                 .to(Topics.DLQ, Produced.with(Serdes.String(), Serdes.String()));
 
         // Valides → suite du pipeline
         KStream<String, PlaybackEvent> valid = branches.get("route-ok")
-                .mapValues(ParseResult::event);
+                .mapValues(v -> v.outcome().event());
 
         // ==== BINGE-2 — Compteur de vues par contenu (2 pts) ====
         // On compte les PLAY par content_id avec dédoublonnage par event_id.
@@ -174,8 +172,8 @@ public final class BingeTopology {
 
     // --- Types internes (le minimum nécessaire) ---
 
-    /** Résultat du parsing+validation. event != null = valide. */
-    record ParseResult(PlaybackEvent event, String error, String raw) {}
+
+
 
     /** PLAY enrichi avec titre/genre du catalogue (pour BINGE-3). */
     record EnrichedPlay(

@@ -67,4 +67,21 @@ public final class JsonSerdes {
             throw new RuntimeException("Serialisation JSON impossible", e);
         }
     }
+
+    /**
+     * Parse en arbre JSON générique, sans jamais lever d'exception.
+     * Renvoie null uniquement si le JSON est syntaxiquement cassé
+     * (tronqué, vide, non-JSON) — c'est le rempart contre le poison pill.
+     * On valide ensuite champ par champ sur le JsonNode retourné.
+     */
+    public static com.fasterxml.jackson.databind.JsonNode parseTree(String json) {
+        if (json == null || json.isBlank()) {
+            return null;
+        }
+        try {
+            return MAPPER.readTree(json);
+        } catch (Exception e) {
+            return null;
+        }
+    }
 }
