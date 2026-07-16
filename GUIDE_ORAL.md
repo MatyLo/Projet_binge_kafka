@@ -9,11 +9,11 @@
 
 ```
 src/main/java/fr/esgi/kafka/binge/
-├── BingeApplication.java          ← Point d'entrée (fourni, pas touché)
+├── BingeApplication.java          ← Point d'entrée + serveur HTTP (BINGE-6)
 ├── BingeTopology.java             ← ★ Toute la logique métier est ici
-├── Topics.java                    ← Constantes des noms de topics (fourni)
+├── Topics.java                    ← Constantes des noms de topics (grp14)
 ├── common/
-│   └── JsonSerdes.java            ← parseOrNull, toJson, of() (fourni)
+│   └── JsonSerdes.java            ← parseTree, parseOrNull, toJson, of()
 ├── model/
 │   ├── PlaybackEvent.java         ← Record événement de lecture (fourni)
 │   ├── CatalogItem.java           ← Record fiche catalogue (fourni)
@@ -33,26 +33,30 @@ Les fichiers marqués ★ sont ceux qu'on a créés.
 ### Ce que fait le code
 
 1. On lit le flux brut en `KStream<String, String>` (clé = user_id, valeur = JSON brut)
-2. `mapValues` : on tente de parser avec `parseOrNull`, puis on valide avec `PlaybackValidator`
+2. `mapValues` : `parseTree()` parse en `JsonNode`, puis `PlaybackValidator.validate()` vérifie chaque champ
 3. `split()` sépare en deux branches : valides → suite, invalides → DLQ
 4. La DLQ reçoit `{"reason": "...", "raw": "..."}` avec le message original brut
 
 ### Questions probables et réponses
 
 **Q : Qu'est-ce qu'un poison pill ?**
-> Un message que le désérialiseur ne peut pas lire (JSON tronqué, vide, non-JSON). Si on utilise un Serde typé directement, l'exception tue la tâche Kafka Streams qui redémarre et retombe sur le même message → boucle infinie. `parseOrNull` l'évite en consommant en String et en renvoyant `null` au lieu de crasher.
+> Un message que le désérialiseur ne peut pas lire (JSON tronqué, vide, non-JSON). Si on utilise un Serde typé directement, l'exception tue la tâche Kafka Streams qui redémarre et retombe sur le même message → boucle infinie. `parseTree()` l'évite en consommant en String, parsant en `JsonNode`, et en renvoyant `null` au lieu de crasher.
+
+**Q : Pourquoi `parseTree()` + `JsonNode` plutôt que `parseOrNull()` directement ?**
+> Avec `parseOrNull(PlaybackEvent.class)`, si un champ a le mauvais type (ex: `"position_seconds": "douze"`), Jackson échoue et on obtient juste "JSON illisible" — pas très utile. Avec `parseTree()`, on obtient un `JsonNode` (arbre brut) et on vérifie chaque champ avec `isTextual()`, `isIntegralNumber()`, etc. → messages d'erreur précis ("Mauvais type : position_seconds").
 
 **Q : Pourquoi `split()` et pas `branch()` ?**
 > L'ancienne API `branch(Predicate...)` a été supprimée en Kafka 4.0. La nouvelle API `split().branch(...).defaultBranch(...)` retourne un `Map<String, KStream>` — plus propre et typé.
 
 **Q : Quelles anomalies gérez-vous ?**
 > Toutes celles listées dans le tableau du README :
-> - JSON tronqué/vide/non-JSON → `parseOrNull` retourne null
-> - Champ requis absent ou null → validateur vérifie event_id, user_id, content_id, etc.
+> - JSON tronqué/vide/non-JSON → `parseTree()` retourne null
+> - Champ requis absent ou null → validateur vérifie avec `checkRequiredText()`
+> - Mauvais type JSON (ex: `"position_seconds": "douze"`) → `isIntegralNumber()` détecte
 > - Enum inconnue → on vérifie event_type ∈ {PLAY, PAUSE, HEARTBEAT, BUFFERING, STOP}
-> - Mauvais type (ex: `"position_seconds": "douze"`) → Jackson échoue, parseOrNull retourne null
 > - Valeur hors bornes → `position_seconds >= 0`
 > - Timestamp illisible → `Instant.parse()` en try-catch
+> - bitrate_kbps (optionnel mais doit être entier si présent)
 
 **Q : Et les retardataires ? Les doublons ?**
 > Les retardataires sont des événements **valides** (tous les champs sont corrects), ils ne vont pas en DLQ. Pour les fenêtres, c'est le **grace period** qui décide si on les accepte ou pas. Les doublons sont gérés dans BINGE-2 (par event_id).

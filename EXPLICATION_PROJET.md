@@ -118,51 +118,43 @@ KStream<String, String> raw = builder.stream(
 ```
 
 ```java
-// ② Pour chaque message, on essaie de le parser puis de le valider.
-//    parseOrNull = si le JSON est cassé, retourne null au lieu de CRASHER.
-//    C'est ça qui nous protège du "poison pill".
-KStream<String, ParseResult> parsed = raw.mapValues(rawJson -> {
-    PlaybackEvent event = JsonSerdes.parseOrNull(rawJson, PlaybackEvent.class);
-    if (event == null) {
-        // JSON cassé, tronqué, vide → on note l'erreur
-        return new ParseResult(null, "JSON illisible ou tronqué", rawJson);
-    }
-    String error = PlaybackValidator.validate(event);
-    if (error != null) {
-        // JSON lisible MAIS champ invalide → on note l'erreur
-        return new ParseResult(null, error, rawJson);
-    }
-    // Tout est bon !
-    return new ParseResult(event, null, rawJson);
+// ② Pour chaque message, on parse en arbre JSON puis on valide champ par champ.
+//    parseTree() = si le JSON est cassé, retourne null au lieu de CRASHER.
+//    validate() travaille sur le JsonNode brut → messages d'erreur précis.
+KStream<String, Validated> validated = raw.mapValues(json -> {
+    var node = JsonSerdes.parseTree(json);           // JSON cassé → null
+    return new Validated(json, PlaybackValidator.validate(node));
 });
 ```
 
-> **`ParseResult`** c'est juste un conteneur avec 3 champs :
-> - `event` = l'événement parsé (ou null si invalide)
-> - `error` = la raison du rejet (ou null si valide)
-> - `raw` = le message original brut (toujours présent)
+> **`Validated`** c'est un conteneur avec 2 champs :
+> - `rawJson` = le message original brut (toujours présent, pour la DLQ)
+> - `outcome` = un `Outcome(event, reason)` — soit l'événement valide, soit la raison du rejet
+>
+> **`Outcome`** est un record dans `PlaybackValidator` : `event` non-null = valide, `reason` non-null = rejeté.
 
 ```java
 // ③ On sépare en 2 branches : les invalides vont en DLQ, les valides continuent.
 //    split() est la nouvelle API de Kafka 4.x (l'ancienne branch() a disparu).
-var branches = parsed.split(Named.as("route-"))
-        .branch((key, pr) -> pr.event() == null, Branched.as("dlq"))  // event null = invalide
-        .defaultBranch(Branched.as("ok"));                             // sinon = valide
+var branches = validated.split(Named.as("route-"))
+        .branch((key, v) -> !v.outcome().isValid(), Branched.as("dlq"))  // invalide
+        .defaultBranch(Branched.as("ok"));                               // valide
 
-// ④ Les invalides → DLQ
+// ④ Les invalides → DLQ avec raison + message original
 branches.get("route-dlq")
-        .mapValues(pr -> JsonSerdes.toJson(new DlqMessage(pr.error(), pr.raw())))
+        .mapValues(v -> JsonSerdes.toJson(Map.of("reason", v.outcome().reason(), "raw", v.rawJson())))
         .to(Topics.DLQ, ...);
 
 // ⑤ Les valides → on extrait l'événement pour la suite
 KStream<String, PlaybackEvent> valid = branches.get("route-ok")
-        .mapValues(ParseResult::event);
+        .mapValues(v -> v.outcome().event());
 ```
 
 > **Vocabulaire :**
 > - **DLQ** = Dead Letter Queue = la poubelle propre. On y met les messages rejetés avec la raison.
 > - **Poison pill** = un message qui fait crasher l'appli en boucle si on ne le gère pas.
 > - **split()** = séparer un flux en plusieurs branches selon une condition.
+> - **parseTree()** = parse le JSON en arbre (`JsonNode`) sans crasher. Permet de vérifier les types (`isTextual`, `isIntegralNumber`) champ par champ.
 
 ---
 
