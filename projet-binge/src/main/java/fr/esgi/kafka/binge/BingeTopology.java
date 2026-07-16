@@ -39,9 +39,7 @@ public final class BingeTopology {
                 Topics.PLAYBACK_EVENTS,
                 Consumed.with(Serdes.String(), Serdes.String()));
 
-        // Sanity check de demarrage : verifiez la connexion au cluster,
-        // puis SUPPRIMEZ ce peek (il pollue les logs et coute cher).
-        raw.peek((key, value) -> System.out.println("[binge] " + key + " -> " + value));
+
 
         // -----------------------------------------------------------------
         // BINGE-1 - Ingestion fiable
