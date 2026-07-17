@@ -100,7 +100,7 @@ public final class BingeTopology {
                         cat != null ? cat.genre() : "INCONNU"));
 
         TimeWindows hopping = TimeWindows
-                .ofSizeAndGrace(Duration.ofMinutes(10), Duration.ofMinutes(5))
+                .ofSizeAndGrace(Duration.ofMinutes(10), Duration.ofHours(3))
                 .advanceBy(Duration.ofMinutes(1));
 
         enriched.groupByKey(Grouped.with(Serdes.String(), JsonSerdes.of(EnrichedPlay.class)))
